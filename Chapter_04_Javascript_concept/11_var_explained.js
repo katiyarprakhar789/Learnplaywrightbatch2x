@@ -11,4 +11,4 @@ printhello()
 // var can be re-assigned, redeclared
 //var is function scoped
 
-//only latest value of variable will be picked in the function
+//only latest value of variable will be picked in the function 
